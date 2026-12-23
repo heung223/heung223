@@ -1,16 +1,39 @@
-## Hi there 👋
+# Heungwoo Cheon
 
-<!--
-**heung223/heung223** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.A. in Social Psychology, Sogang University.
 
-Here are some ideas to get you started:
+I’m interested in how sociocultural contexts shape moral judgments and how these judgments change over time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Moral Psychology
+- Cross-Cultural Psychology
+- Historical Psychology
+- Online Social Behavior
+- Computational Social Science
+
+I work with:
+
+- Cross-cultural experiments and surveys
+- Large-scale social media and popular music data
+- Natural language processing and large language models
+- Statistical modeling and data visualization in R and Python
+
+---
+
+# 천흥우
+
+서강대학교 사회심리학 석사.
+
+사회문화적 맥락이 도덕적 판단에 어떤 영향을 미치고, 이러한 판단이 시간에 따라 어떻게 변하는지에 관심이 있습니다.
+
+- 도덕심리학
+- 비교문화심리학
+- 역사심리학
+- 온라인 사회행동
+- 계산사회과학
+
+주로 하는 작업은 다음과 같습니다.
+
+- 비교문화 실험 및 설문 연구
+- 대규모 소셜미디어 및 대중음악 데이터 수집·분석
+- 자연어처리 및 대규모 언어모델 활용
+- R과 Python을 활용한 통계 모형 분석 및 데이터 시각화
