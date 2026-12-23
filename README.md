@@ -13,7 +13,7 @@ I’m interested in how sociocultural contexts shape moral judgments and how the
 I work with:
 
 - Cross-cultural experiments and surveys
-- Large-scale social media and popular music data
+- Analysis of large-scale social media and longitudinal text data
 - Natural language processing and large language models
 - Statistical modeling and data visualization in R and Python
 
@@ -34,6 +34,6 @@ I work with:
 주로 하는 작업은 다음과 같습니다.
 
 - 비교문화 실험 및 설문 연구
-- 대규모 소셜미디어 및 대중음악 데이터 수집·분석
+- 대규모 소셜미디어 및 장기간 텍스트 데이터 분석
 - 자연어처리 및 대규모 언어모델 활용
 - R과 Python을 활용한 통계 모형 분석 및 데이터 시각화
